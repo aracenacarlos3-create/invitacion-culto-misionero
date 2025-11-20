@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Confraternidad Juvenil - IEANJ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* Imagen de fondo de jóvenes/concierto */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-card {
+            background: rgba(20, 20, 40, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <!-- Contenedor Principal -->
+    <div class="glass-card w-full max-w-md rounded-3xl overflow-hidden shadow-2xl relative text-white animate-float">
+        
+        <!-- Elemento decorativo superior -->
+        <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500"></div>
+
+        <!-- Encabezado -->
+        <div class="p-8 text-center pt-10">
+            <div class="inline-block bg-blue-600/30 rounded-full px-4 py-1 text-xs font-bold tracking-widest mb-4 border border-blue-400/30">
+                IEANJ ALGARROBO
+            </div>
+            <h3 class="text-sm text-gray-300 uppercase tracking-wide mb-1">Iglesia Evangélica Apostólica</h3>
+            <h2 class="text-xs text-gray-400 uppercase tracking-wide mb-6">Del Nombre de Jesús</h2>
+            
+            <h1 class="text-4xl font-black mb-2 text-white leading-tight">
+                CONFRATERNIDAD <br>
+                <span class="text-gradient">JUVENIL</span>
+            </h1>
+            <p class="text-gray-300 text-sm mt-2 px-4">Un tiempo para conectar, adorar y crecer juntos.</p>
+        </div>
+
+        <!-- Sección de Iconos/Actividades -->
+        <div class="flex justify-center space-x-6 py-2 mb-4">
+            <div class="flex flex-col items-center group">
+                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-2 group-hover:bg-blue-500/20 transition duration-300">
+                    <i class="fas fa-music text-blue-400 text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-300">Alabanzas</span>
+            </div>
+            <div class="flex flex-col items-center group">
+                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-2 group-hover:bg-purple-500/20 transition duration-300">
+                    <i class="fas fa-book-bible text-purple-400 text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-300">Palabra</span>
+            </div>
+            <div class="flex flex-col items-center group">
+                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-2 group-hover:bg-pink-500/20 transition duration-300">
+                    <i class="fas fa-pizza-slice text-pink-400 text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-300">Compartir</span>
+            </div>
+        </div>
+
+        <!-- Detalles del Evento -->
+        <div class="bg-black/20 mx-4 rounded-2xl p-5 space-y-4 mb-6 border border-white/5">
+            <!-- Fecha -->
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center shrink-0 shadow-lg shadow-blue-600/30">
+                    <i class="far fa-calendar-alt text-white"></i>
+                </div>
+                <div class="ml-4 text-left">
+                    <p class="text-xs text-blue-300 font-bold uppercase">¿Cuándo?</p>
+                    <p class="text-lg font-semibold">Domingo, 30 de Noviembre</p>
+                </div>
+            </div>
+
+            <!-- Hora -->
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-lg bg-purple-600 flex items-center justify-center shrink-0 shadow-lg shadow-purple-600/30">
+                    <i class="far fa-clock text-white"></i>
+                </div>
+                <div class="ml-4 text-left">
+                    <p class="text-xs text-purple-300 font-bold uppercase">Hora</p>
+                    <p class="text-lg font-semibold">17:00 Hrs.</p>
+                </div>
+            </div>
+
+            <!-- Lugar -->
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-lg bg-pink-600 flex items-center justify-center shrink-0 shadow-lg shadow-pink-600/30">
+                    <i class="fas fa-map-marker-alt text-white"></i>
+                </div>
+                <div class="ml-4 text-left">
+                    <p class="text-xs text-pink-300 font-bold uppercase">¿Dónde?</p>
+                    <p class="text-lg font-semibold leading-tight">San Mateo 12, Algarrobo</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de Acción -->
+        <div class="px-8 pb-8 space-y-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=San+Mateo+12+Algarrobo" target="_blank" class="block w-full bg-white text-blue-900 font-bold py-3 rounded-xl text-center shadow-lg transform transition hover:scale-[1.02] hover:bg-gray-100">
+                <i class="fas fa-location-arrow mr-2"></i> Ver Ubicación
+            </a>
+            
+            <!-- Botón para generar mensaje de compartir -->
+            <button onclick="generarMensajeCompartir()" class="block w-full border border-white/30 bg-white/5 text-white font-semibold py-3 rounded-xl text-center hover:bg-white/10 transition">
+                <i class="fab fa-whatsapp mr-2"></i> Generar Mensaje para Compartir
+            </button>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="bg-black/40 py-3 text-center">
+            <p class="text-sm font-medium text-blue-200">¡Te esperamos, no faltes!</p>
+        </div>
+
+    </div>
+
+    <script>
+        function generarMensajeCompartir() {
+            // Mensaje descriptivo del evento para compartir por WhatsApp
+            const texto = [
+                "🎉 ¡Te invitamos a la Confraternidad Juvenil de la IEANJ Algarrobo! 🎉",
+                "",
+                "📅 Fecha: Domingo, 30 de Noviembre",
+                "⏰ Hora: 17:00 Hrs.",
+                "📍 Dirección: San Mateo 12, Algarrobo",
+                "",
+                "Tendremos:",
+                "🎶 Alabanzas",
+                "📖 Palabra de Dios",
+                "🍕 Un tiempo de compartir",
+                "",
+                "¡Será un tiempo increíble! ¡Te esperamos!"
+            ].join('\n'); // Unir con saltos de línea para WhatsApp
+
+            const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
